@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Descubra o Japão</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background-color: #c62828;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+    main {
+      max-width: 960px;
+      margin: 30px auto;
+      padding: 0 15px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    h2 {
+      color: #c62828;
+      border-bottom: 2px solid #c62828;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      margin-top: 10px;
+      margin-bottom: 20px;
+    }
+    p {
+      line-height: 1.6;
+      font-size: 1.1rem;
+    }
+    footer {
+      background-color: #c62828;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 1rem;
+    }
+    a {
+      color: #c62828;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    Descubra o Japão
+  </header>
+
+  <main>
+    <section>
+      <h2>Introdução</h2>
+      <p>O Japão é um país insular localizado na Ásia Oriental, famoso por sua cultura rica, tecnologia avançada e belezas naturais impressionantes. Entre tradição e modernidade, o Japão encanta visitantes do mundo inteiro.</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Mount_Fuji_from_Hakone_2009-01-01.jpg" alt="Monte Fuji, Japão" />
+    </section>
+
+    <section>
+      <h2>Cultura</h2>
+      <p>A cultura japonesa é uma combinação única de costumes antigos e inovações modernas. Tradições como o chá, o ikebana (arranjo floral), e o teatro Noh convivem com a cultura pop, como o anime e os videogames.</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/fd/Kyoto_Gion_Matsuri_Festival_2014.jpg" alt="Festival Gion Matsuri, Kyoto" />
+    </section>
+
+    <section>
+      <h2>Gastronomia</h2>
+      <p>A culinária japonesa é conhecida mundialmente por sua diversidade e sabor. Pratos como sushi, ramen, tempura e sashimi são apenas algumas das delícias que você pode experimentar no país.</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Sushi_platter.jpg" alt="Prato de sushi" />
+    </section>
+
+    <section>
+      <h2>Locais Turísticos</h2>
+      <p>Entre os destinos mais visitados do Japão estão o Monte Fuji, a cidade histórica de Kyoto, os templos de Nara, e a vibrante metrópole de Tóquio. Cada lugar oferece experiências únicas para quem deseja conhecer o país.</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/58/Kyoto_temple_in_autumn.jpg" alt="Templo em Kyoto no outono" />
+    </section>
+  </main>
+
+   <section id="contato">
+            <div class="container p-5 d-flex justify-content-center">
+                <div class="col-md-8 col-lg-10 rounded-5 formulario"> <!-- Caixa do formulário com 60% de largura -->
+                    <h2 class="mb-3">Saiba mais!</h2>
+                    <form>
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu nome completo">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu email">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4"
+                                placeholder="Escreva sua mensagem"></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill tamanho-botao">Enviar
+                                mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="text-center p-3 fst-italic">
+        <p>Saiba mais!</p>
+        <i class="bi bi-whatsapp"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-tiktok"></i>
+        <p class="mt-3">Desenvolvido por Emanuelly Aimi. Projeto fictício sem fins comerciais.</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>
